@@ -1,5 +1,10 @@
 # Rate Radar — Telegram-бот курсов валют
 
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![aiogram](https://img.shields.io/badge/aiogram-3.x-26A5E4?style=flat-square)](https://docs.aiogram.dev/)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![Kwork](https://img.shields.io/badge/Kwork-Заказать-00a046?style=flat-square)](https://kwork.ru/user/nikitasokolov44)
+
 Telegram-бот на **aiogram 3**: курсы ЦБ РФ, криптовалюты, конвертер.
 
 ## Функции
